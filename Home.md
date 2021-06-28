@@ -37,7 +37,7 @@
 
 <h3 id="search">搜尋座標</h3>
 
-![主視窗-搜尋座標](uploads/lmcs/搜尋座標.png)
+![主視窗-搜尋座標](uploads/lmcs/searchcoords.png)
 
 * 輸入陣列數功能  
 如您的待校正圖檔的格點數為9x9=81點 ，請在陣列數內填入9即可。
