@@ -24,7 +24,7 @@
 
 <h3 id="影像處理">影像處理</h3>
 
-![主視窗-影像處理](uploads/lmcs/main-imageprocess.jpg)
+![主視窗-影像處理](uploads/lmcs/main-imageprocess.png)
 
 * 載入影像  
 載入待校正影像，支援bmp jpg jpeg png 等影像格式。
@@ -52,7 +52,7 @@
 
 <h2 id="coords">座標</h2>
 
-![主視窗-座標](uploads/lmcs/座標.png)
+![主視窗-座標](uploads/lmcs/coords.png)
 
 * 座標列表功能  
 在點擊搜尋座標後，相關的座標紀錄會顯示在座標列表內。點選座標列表內任一座標即可在下方的放大視窗內觀看該座標的實際位置。
@@ -64,7 +64,7 @@
 
 <h3 id="output">輸出</h3>
 
-![主視窗-輸出](uploads/lmcs/輸出.png)
+![主視窗-輸出](uploads/lmcs/output.png)
 
 * 排列方向功能  
 可依照各家雕刻軟體需要的排列方式將座標重新排列。
@@ -78,7 +78,7 @@ SAM Light多點模式，直接輸出符合SAM Light校正用文字檔，可直�
 
 <h3 id="setting">設定</h3>
 
-![主視窗-設定](uploads/lmcs/設定.png)
+![主視窗-設定](uploads/lmcs/setting.png)
 
 * 影像載入尺寸功能  
 預設為x1(一倍)，可直接選取其他倍率，並在搜尋座標時系統會依照所選取之倍率提高待校正影像的像數。
