@@ -1,3 +1,5 @@
+<meta property="og:image" content="https://raw.githubusercontent.com/wiki/actionlaser/LMCS/fb-use.jpg" />
+
 * [簡介](#簡介)
 * [軟體各頁面功能解說](#軟體各頁面功能解說)
   * [影像處理](#影像處理)
